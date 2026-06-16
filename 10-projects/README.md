@@ -18,3 +18,9 @@ Suggested project folders:
 ├── allpick/
 └── planning-is-self-care/
 ```
+
+## Current Notes
+
+### TFTgogo
+
+- [Authentication flow](tftgogo/auth/auth-flow.md)

@@ -41,6 +41,13 @@ engineering-notes/
 | Troubleshooting | What broke, how it was traced, and how it was fixed |
 | Decision records | Trade-offs and reasons behind implementation choices |
 
+## Current Notes
+
+- [TFTgogo authentication flow](10-projects/tftgogo/auth/auth-flow.md)
+- [Browser and request basics](20-backend/http/browser-and-request-basics.md)
+- [JWT session vs token basics](20-backend/security/jwt-session-vs-token.md)
+- [PowerShell command reference](30-troubleshooting/tooling/powershell-command-reference.md)
+
 ## Migration Rule
 
 When moving a blog post into this repository:

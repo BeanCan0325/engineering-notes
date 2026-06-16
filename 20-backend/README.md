@@ -8,9 +8,15 @@ Suggested topic folders:
 20-backend/
 ├── java/
 ├── spring-boot/
-├── spring-security/
+├── security/
 ├── jpa/
 ├── database/
+├── http/
 ├── api-design/
 └── testing/
 ```
+
+## Current Notes
+
+- [Browser and request basics](http/browser-and-request-basics.md)
+- [JWT session vs token basics](security/jwt-session-vs-token.md)

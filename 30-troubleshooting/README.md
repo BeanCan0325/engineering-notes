@@ -9,3 +9,7 @@ Each note should answer:
 - How did I trace the flow?
 - What was the actual cause?
 - What would I check first next time?
+
+## Current Notes
+
+- [PowerShell command reference](tooling/powershell-command-reference.md)
